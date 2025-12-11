@@ -1,0 +1,14 @@
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\CalcWrittenIn13Min.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\CalcWrittenIn13Min.AssemblyInfoInputs.cache
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\CalcWrittenIn13Min.AssemblyInfo.cs
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\CalcWrittenIn13Min.csproj.CoreCompileInputs.cache
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\bin\Debug\net10.0\CalcWrittenIn13Min.exe
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\bin\Debug\net10.0\CalcWrittenIn13Min.deps.json
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\bin\Debug\net10.0\CalcWrittenIn13Min.runtimeconfig.json
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\bin\Debug\net10.0\CalcWrittenIn13Min.dll
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\bin\Debug\net10.0\CalcWrittenIn13Min.pdb
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\CalcWrittenIn13Min.dll
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\refint\CalcWrittenIn13Min.dll
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\CalcWrittenIn13Min.pdb
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\CalcWrittenIn13Min.genruntimeconfig.cache
+C:\Users\marxa\Documents\GitHub\CalcWrittenIn13Min\obj\Debug\net10.0\ref\CalcWrittenIn13Min.dll
